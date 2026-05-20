@@ -77,4 +77,6 @@ When Boss fills `project-intake.md` before task start, Moss reads it and skips s
 
 ## Citation
 
+Designed and published by Huang Kai (huangjk8023@yeah.net).
+
 Built for the Hermes Agent system. Part of the open-source AI agent workflow toolkit.
